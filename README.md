@@ -1,3 +1,5 @@
+# Since hypixel is updating past 1.8.9, this module became fully irrelevant and shall be archived, o7
+
 # CatboyAddons
 
 **The [ChatTriggers](https://chattriggers.com/) module for Hypixel SkyBlock Meowers**  
